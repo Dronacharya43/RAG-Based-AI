@@ -1,0 +1,2273 @@
+{
+    "chunks": [
+        {
+            "id": 0,
+            "title": "Introduction to Programming & Python",
+            "start": 0.0,
+            "end": 2.0,
+            "text": " Welcome to 100 days of code guys"
+        },
+        {
+            "id": 1,
+            "title": "Introduction to Programming & Python",
+            "start": 2.0,
+            "end": 7.0,
+            "text": " In 100 days of code we are going to learn python programming from zero to job ready"
+        },
+        {
+            "id": 2,
+            "title": "Introduction to Programming & Python",
+            "start": 7.0,
+            "end": 9.0,
+            "text": " If you have given 100 days here"
+        },
+        {
+            "id": 3,
+            "title": "Introduction to Programming & Python",
+            "start": 9.0,
+            "end": 10.0,
+            "text": " Dedicated 100 days"
+        },
+        {
+            "id": 4,
+            "title": "Introduction to Programming & Python",
+            "start": 10.0,
+            "end": 13.0,
+            "text": " So I will tell you in a bite size lesson"
+        },
+        {
+            "id": 5,
+            "title": "Introduction to Programming & Python",
+            "start": 13.0,
+            "end": 17.0,
+            "text": " Python programming we will take it to the advanced of zero"
+        },
+        {
+            "id": 6,
+            "title": "Introduction to Programming & Python",
+            "start": 17.0,
+            "end": 20.0,
+            "text": " In the beginning you will think that how easy it is"
+        },
+        {
+            "id": 7,
+            "title": "Introduction to Programming & Python",
+            "start": 20.0,
+            "end": 21.0,
+            "text": " It is a play of children"
+        },
+        {
+            "id": 8,
+            "title": "Introduction to Programming & Python",
+            "start": 21.0,
+            "end": 24.0,
+            "text": " And after that such videos will go ahead"
+        },
+        {
+            "id": 9,
+            "title": "Introduction to Programming & Python",
+            "start": 24.0,
+            "end": 25.0,
+            "text": " And we will go to day 100"
+        },
+        {
+            "id": 10,
+            "title": "Introduction to Programming & Python",
+            "start": 25.0,
+            "end": 27.0,
+            "text": " We will raise the bar like anything"
+        },
+        {
+            "id": 11,
+            "title": "Introduction to Programming & Python",
+            "start": 27.0,
+            "end": 29.0,
+            "text": " We will work on complex projects"
+        },
+        {
+            "id": 12,
+            "title": "Introduction to Programming & Python",
+            "start": 29.0,
+            "end": 32.0,
+            "text": " We will work on things that are used in the industry"
+        },
+        {
+            "id": 13,
+            "title": "Introduction to Programming & Python",
+            "start": 32.0,
+            "end": 34.0,
+            "text": " So it will be a lot of excitement and fun"
+        },
+        {
+            "id": 14,
+            "title": "Introduction to Programming & Python",
+            "start": 34.0,
+            "end": 37.0,
+            "text": " Python is a dynamically typed object oriented programming language"
+        },
+        {
+            "id": 15,
+            "title": "Introduction to Programming & Python",
+            "start": 37.0,
+            "end": 40.0,
+            "text": " Which was made by Guido Van Rossum in 1991"
+        },
+        {
+            "id": 16,
+            "title": "Introduction to Programming & Python",
+            "start": 40.0,
+            "end": 43.0,
+            "text": " Guido Van Rossum was watching a show called Monty Python Circus on TV"
+        },
+        {
+            "id": 17,
+            "title": "Introduction to Programming & Python",
+            "start": 43.0,
+            "end": 45.0,
+            "text": " When he was working on this language"
+        },
+        {
+            "id": 18,
+            "title": "Introduction to Programming & Python",
+            "start": 45.0,
+            "end": 48.0,
+            "text": " And he thought why not I give it a name Python"
+        },
+        {
+            "id": 19,
+            "title": "Introduction to Programming & Python",
+            "start": 48.0,
+            "end": 50.0,
+            "text": " And since then his name is Python"
+        },
+        {
+            "id": 20,
+            "title": "Introduction to Programming & Python",
+            "start": 50.0,
+            "end": 53.0,
+            "text": " In this course we will do a lot of practice along with theory"
+        },
+        {
+            "id": 21,
+            "title": "Introduction to Programming & Python",
+            "start": 53.0,
+            "end": 55.0,
+            "text": " A lot of exercises and quizzes are going to come in it"
+        },
+        {
+            "id": 22,
+            "title": "Introduction to Programming & Python",
+            "start": 55.0,
+            "end": 58.0,
+            "text": " And we are waiting for a lot of challenges for you"
+        },
+        {
+            "id": 23,
+            "title": "Introduction to Programming & Python",
+            "start": 58.0,
+            "end": 59.0,
+            "text": " So that's why I am telling you"
+        },
+        {
+            "id": 24,
+            "title": "Introduction to Programming & Python",
+            "start": 59.0,
+            "end": 61.0,
+            "text": " I will enter my computer button"
+        },
+        {
+            "id": 25,
+            "title": "Introduction to Programming & Python",
+            "start": 61.0,
+            "end": 65.0,
+            "text": " And immediately introduce you to the strange and random nature of Python"
+        },
+        {
+            "id": 26,
+            "title": "Introduction to Programming & Python",
+            "start": 65.0,
+            "end": 67.0,
+            "text": " So right now you like this video"
+        },
+        {
+            "id": 27,
+            "title": "Introduction to Programming & Python",
+            "start": 67.0,
+            "end": 69.0,
+            "text": " And subscribe and turn on the notifications"
+        },
+        {
+            "id": 28,
+            "title": "Introduction to Programming & Python",
+            "start": 69.0,
+            "end": 71.0,
+            "text": " So that you don't miss any day"
+        },
+        {
+            "id": 29,
+            "title": "Introduction to Programming & Python",
+            "start": 71.0,
+            "end": 73.0,
+            "text": " And keep getting notifications every day"
+        },
+        {
+            "id": 30,
+            "title": "Introduction to Programming & Python",
+            "start": 73.0,
+            "end": 75.0,
+            "text": " Because it is very easy to get lost in the sea of YouTube"
+        },
+        {
+            "id": 31,
+            "title": "Introduction to Programming & Python",
+            "start": 75.0,
+            "end": 79.0,
+            "text": " So you all have accepted the 100 days of code challenge right now"
+        },
+        {
+            "id": 32,
+            "title": "Introduction to Programming & Python",
+            "start": 79.0,
+            "end": 80.0,
+            "text": " Write in the comment section below"
+        },
+        {
+            "id": 33,
+            "title": "Introduction to Programming & Python",
+            "start": 80.0,
+            "end": 82.0,
+            "text": " I accept the 100 days of code challenge"
+        },
+        {
+            "id": 34,
+            "title": "Introduction to Programming & Python",
+            "start": 82.0,
+            "end": 83.0,
+            "text": " Let's get started"
+        },
+        {
+            "id": 35,
+            "title": "Introduction to Programming & Python",
+            "start": 89.0,
+            "end": 95.0,
+            "text": " So I have come here in Google Chrome browser"
+        },
+        {
+            "id": 36,
+            "title": "Introduction to Programming & Python",
+            "start": 95.0,
+            "end": 99.0,
+            "text": " And I will tell you how to download and install Python"
+        },
+        {
+            "id": 37,
+            "title": "Introduction to Programming & Python",
+            "start": 99.0,
+            "end": 101.0,
+            "text": " So as soon as you write Python"
+        },
+        {
+            "id": 38,
+            "title": "Introduction to Programming & Python",
+            "start": 101.0,
+            "end": 103.0,
+            "text": " So you will come to python.org"
+        },
+        {
+            "id": 39,
+            "title": "Introduction to Programming & Python",
+            "start": 103.0,
+            "end": 105.0,
+            "text": " And here according to your platform"
+        },
+        {
+            "id": 40,
+            "title": "Introduction to Programming & Python",
+            "start": 105.0,
+            "end": 108.0,
+            "text": " Sir, the latest download of Python will be available"
+        },
+        {
+            "id": 41,
+            "title": "Introduction to Programming & Python",
+            "start": 108.0,
+            "end": 109.0,
+            "text": " As you can see I am in Mac OS"
+        },
+        {
+            "id": 42,
+            "title": "Introduction to Programming & Python",
+            "start": 109.0,
+            "end": 114.0,
+            "text": " So for Mac OS Python 3.11 is giving"
+        },
+        {
+            "id": 43,
+            "title": "Introduction to Programming & Python",
+            "start": 114.0,
+            "end": 115.0,
+            "text": " So I will download it"
+        },
+        {
+            "id": 44,
+            "title": "Introduction to Programming & Python",
+            "start": 115.0,
+            "end": 116.0,
+            "text": " And as soon as it will be downloaded"
+        },
+        {
+            "id": 45,
+            "title": "Introduction to Programming & Python",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " You can download your favorite IDE, VS code"
+        },
+        {
+            "id": 46,
+            "title": "Introduction to Programming & Python",
+            "start": 118.0,
+            "end": 120.0,
+            "text": " Or you can download anything"
+        },
+        {
+            "id": 47,
+            "title": "Introduction to Programming & Python",
+            "start": 120.0,
+            "end": 122.0,
+            "text": " Python to use in your computer"
+        },
+        {
+            "id": 48,
+            "title": "Introduction to Programming & Python",
+            "start": 122.0,
+            "end": 125.0,
+            "text": " But I will use the applet here"
+        },
+        {
+            "id": 49,
+            "title": "Introduction to Programming & Python",
+            "start": 125.0,
+            "end": 128.0,
+            "text": " And you can use the applet"
+        },
+        {
+            "id": 50,
+            "title": "Introduction to Programming & Python",
+            "start": 128.0,
+            "end": 131.0,
+            "text": " This is a collaborative browser-based IDE"
+        },
+        {
+            "id": 51,
+            "title": "Introduction to Programming & Python",
+            "start": 131.0,
+            "end": 132.0,
+            "text": " I am using it because"
+        },
+        {
+            "id": 52,
+            "title": "Introduction to Programming & Python",
+            "start": 132.0,
+            "end": 135.0,
+            "text": " Because it seems very easy to use"
+        },
+        {
+            "id": 53,
+            "title": "Introduction to Programming & Python",
+            "start": 135.0,
+            "end": 136.0,
+            "text": " And along with that"
+        },
+        {
+            "id": 54,
+            "title": "Introduction to Programming & Python",
+            "start": 136.0,
+            "end": 140.0,
+            "text": " It is going to be very easy for you to give code for me"
+        },
+        {
+            "id": 55,
+            "title": "Introduction to Programming & Python",
+            "start": 140.0,
+            "end": 143.0,
+            "text": " So here I will sign in with my Google account"
+        },
+        {
+            "id": 56,
+            "title": "Introduction to Programming & Python",
+            "start": 143.0,
+            "end": 146.0,
+            "text": " And after that I will be redirected to this screen"
+        },
+        {
+            "id": 57,
+            "title": "Introduction to Programming & Python",
+            "start": 146.0,
+            "end": 147.0,
+            "text": " So as you can see"
+        },
+        {
+            "id": 58,
+            "title": "Introduction to Programming & Python",
+            "start": 147.0,
+            "end": 148.0,
+            "text": " My account is being downloaded"
+        },
+        {
+            "id": 59,
+            "title": "Introduction to Programming & Python",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " All my rappels are here"
+        },
+        {
+            "id": 60,
+            "title": "Introduction to Programming & Python",
+            "start": 150.0,
+            "end": 153.0,
+            "text": " Rapplet basically gives you an online way to write code"
+        },
+        {
+            "id": 61,
+            "title": "Introduction to Programming & Python",
+            "start": 153.0,
+            "end": 155.0,
+            "text": " If your computer is not fast"
+        },
+        {
+            "id": 62,
+            "title": "Introduction to Programming & Python",
+            "start": 155.0,
+            "end": 157.0,
+            "text": " Or you have a problem"
+        },
+        {
+            "id": 63,
+            "title": "Introduction to Programming & Python",
+            "start": 157.0,
+            "end": 158.0,
+            "text": " Compute wise"
+        },
+        {
+            "id": 64,
+            "title": "Introduction to Programming & Python",
+            "start": 158.0,
+            "end": 161.0,
+            "text": " That is, your computer lacks a lot"
+        },
+        {
+            "id": 65,
+            "title": "Introduction to Programming & Python",
+            "start": 161.0,
+            "end": 163.0,
+            "text": " So you just need a browser tab"
+        },
+        {
+            "id": 66,
+            "title": "Introduction to Programming & Python",
+            "start": 163.0,
+            "end": 165.0,
+            "text": " And you can follow me"
+        },
+        {
+            "id": 67,
+            "title": "Introduction to Programming & Python",
+            "start": 165.0,
+            "end": 167.0,
+            "text": " And because I will use the applet"
+        },
+        {
+            "id": 68,
+            "title": "Introduction to Programming & Python",
+            "start": 167.0,
+            "end": 170.0,
+            "text": " It will be easy for you to follow me"
+        },
+        {
+            "id": 69,
+            "title": "Introduction to Programming & Python",
+            "start": 170.0,
+            "end": 173.0,
+            "text": " So here I will go to my rappels quickly"
+        },
+        {
+            "id": 70,
+            "title": "Introduction to Programming & Python",
+            "start": 173.0,
+            "end": 175.0,
+            "text": " I have already made some rappels"
+        },
+        {
+            "id": 71,
+            "title": "Introduction to Programming & Python",
+            "start": 175.0,
+            "end": 177.0,
+            "text": " And I scroll down"
+        },
+        {
+            "id": 72,
+            "title": "Introduction to Programming & Python",
+            "start": 177.0,
+            "end": 179.0,
+            "text": " And I will go to the folder"
+        },
+        {
+            "id": 73,
+            "title": "Introduction to Programming & Python",
+            "start": 179.0,
+            "end": 184.0,
+            "text": " And this is our day 1 rappel"
+        },
+        {
+            "id": 74,
+            "title": "Introduction to Programming & Python",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " So here you can see"
+        },
+        {
+            "id": 75,
+            "title": "Introduction to Programming & Python",
+            "start": 186.0,
+            "end": 190.0,
+            "text": " That my video will be seen in the floating pane"
+        },
+        {
+            "id": 76,
+            "title": "Introduction to Programming & Python",
+            "start": 190.0,
+            "end": 193.0,
+            "text": " And here will be our content"
+        },
+        {
+            "id": 77,
+            "title": "Introduction to Programming & Python",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " And here we will write the code"
+        },
+        {
+            "id": 78,
+            "title": "Introduction to Programming & Python",
+            "start": 195.0,
+            "end": 198.0,
+            "text": " So I will keep the console here"
+        },
+        {
+            "id": 79,
+            "title": "Introduction to Programming & Python",
+            "start": 198.0,
+            "end": 200.0,
+            "text": " And along with that"
+        },
+        {
+            "id": 80,
+            "title": "Introduction to Programming & Python",
+            "start": 200.0,
+            "end": 203.0,
+            "text": " The code I will show you"
+        },
+        {
+            "id": 81,
+            "title": "Introduction to Programming & Python",
+            "start": 203.0,
+            "end": 204.0,
+            "text": " I will close it here"
+        },
+        {
+            "id": 82,
+            "title": "Introduction to Programming & Python",
+            "start": 204.0,
+            "end": 205.0,
+            "text": " I will write the code here"
+        },
+        {
+            "id": 83,
+            "title": "Introduction to Programming & Python",
+            "start": 205.0,
+            "end": 206.0,
+            "text": " And here the output of that code will be there"
+        },
+        {
+            "id": 84,
+            "title": "Introduction to Programming & Python",
+            "start": 206.0,
+            "end": 210.0,
+            "text": " So I will quickly make a new file"
+        },
+        {
+            "id": 85,
+            "title": "Introduction to Programming & Python",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " So I will click here"
+        },
+        {
+            "id": 86,
+            "title": "Introduction to Programming & Python",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " And open main.py"
+        },
+        {
+            "id": 87,
+            "title": "Introduction to Programming & Python",
+            "start": 214.0,
+            "end": 217.0,
+            "text": " And I want to open main.py here"
+        },
+        {
+            "id": 88,
+            "title": "Introduction to Programming & Python",
+            "start": 217.0,
+            "end": 219.0,
+            "text": " So you see how easy it is to use it"
+        },
+        {
+            "id": 89,
+            "title": "Introduction to Programming & Python",
+            "start": 219.0,
+            "end": 221.0,
+            "text": " Here will be the tutorial"
+        },
+        {
+            "id": 90,
+            "title": "Introduction to Programming & Python",
+            "start": 221.0,
+            "end": 223.0,
+            "text": " Here we will write the code"
+        },
+        {
+            "id": 91,
+            "title": "Introduction to Programming & Python",
+            "start": 223.0,
+            "end": 225.0,
+            "text": " Here will be the output"
+        },
+        {
+            "id": 92,
+            "title": "Introduction to Programming & Python",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " And here will be our video"
+        },
+        {
+            "id": 93,
+            "title": "Introduction to Programming & Python",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " Which you can watch"
+        },
+        {
+            "id": 94,
+            "title": "Introduction to Programming & Python",
+            "start": 229.0,
+            "end": 231.0,
+            "text": " Now here I have put a demo video"
+        },
+        {
+            "id": 95,
+            "title": "Introduction to Programming & Python",
+            "start": 231.0,
+            "end": 234.0,
+            "text": " You will get to see our day video here"
+        },
+        {
+            "id": 96,
+            "title": "Introduction to Programming & Python",
+            "start": 234.0,
+            "end": 235.0,
+            "text": " If you are thinking that"
+        },
+        {
+            "id": 97,
+            "title": "Introduction to Programming & Python",
+            "start": 235.0,
+            "end": 236.0,
+            "text": " How I did this"
+        },
+        {
+            "id": 98,
+            "title": "Introduction to Programming & Python",
+            "start": 236.0,
+            "end": 239.0,
+            "text": " Then I will give you a link in the description"
+        },
+        {
+            "id": 99,
+            "title": "Introduction to Programming & Python",
+            "start": 239.0,
+            "end": 241.0,
+            "text": " You will get to know how to do this"
+        },
+        {
+            "id": 100,
+            "title": "Introduction to Programming & Python",
+            "start": 241.0,
+            "end": 243.0,
+            "text": " In case any teacher is watching this"
+        },
+        {
+            "id": 101,
+            "title": "Introduction to Programming & Python",
+            "start": 243.0,
+            "end": 245.0,
+            "text": " So now let's talk about python quickly"
+        },
+        {
+            "id": 102,
+            "title": "Introduction to Programming & Python",
+            "start": 245.0,
+            "end": 247.0,
+            "text": " But before that"
+        },
+        {
+            "id": 103,
+            "title": "Introduction to Programming & Python",
+            "start": 247.0,
+            "end": 249.0,
+            "text": " I want to talk about what is programming"
+        },
+        {
+            "id": 104,
+            "title": "Introduction to Programming & Python",
+            "start": 249.0,
+            "end": 251.0,
+            "text": " So as you can see"
+        },
+        {
+            "id": 105,
+            "title": "Introduction to Programming & Python",
+            "start": 251.0,
+            "end": 254.0,
+            "text": " Programming is a way for us to tell computers what to do"
+        },
+        {
+            "id": 106,
+            "title": "Introduction to Programming & Python",
+            "start": 254.0,
+            "end": 257.0,
+            "text": " We want to tell computers what to do"
+        },
+        {
+            "id": 107,
+            "title": "Introduction to Programming & Python",
+            "start": 257.0,
+            "end": 259.0,
+            "text": " And we do that with the help of programming"
+        },
+        {
+            "id": 108,
+            "title": "Introduction to Programming & Python",
+            "start": 259.0,
+            "end": 261.0,
+            "text": " If you have a calculator at home"
+        },
+        {
+            "id": 109,
+            "title": "Introduction to Programming & Python",
+            "start": 261.0,
+            "end": 263.0,
+            "text": " So the calculator is programmed"
+        },
+        {
+            "id": 110,
+            "title": "Introduction to Programming & Python",
+            "start": 263.0,
+            "end": 265.0,
+            "text": " In such a way that we can tell it"
+        },
+        {
+            "id": 111,
+            "title": "Introduction to Programming & Python",
+            "start": 265.0,
+            "end": 267.0,
+            "text": " How much is 5 plus 9"
+        },
+        {
+            "id": 112,
+            "title": "Introduction to Programming & Python",
+            "start": 267.0,
+            "end": 268.0,
+            "text": " Now 5 plus 9 you will say"
+        },
+        {
+            "id": 113,
+            "title": "Introduction to Programming & Python",
+            "start": 268.0,
+            "end": 269.0,
+            "text": " It is 14"
+        },
+        {
+            "id": 114,
+            "title": "Introduction to Programming & Python",
+            "start": 269.0,
+            "end": 270.0,
+            "text": " I know this"
+        },
+        {
+            "id": 115,
+            "title": "Introduction to Programming & Python",
+            "start": 270.0,
+            "end": 272.0,
+            "text": " So why should I use a calculator"
+        },
+        {
+            "id": 116,
+            "title": "Introduction to Programming & Python",
+            "start": 272.0,
+            "end": 274.0,
+            "text": " But how about 2 3 4 5 3 4 5 3"
+        },
+        {
+            "id": 117,
+            "title": "Introduction to Programming & Python",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " Multiplied by 5 6 4 5 6"
+        },
+        {
+            "id": 118,
+            "title": "Introduction to Programming & Python",
+            "start": 276.0,
+            "end": 277.0,
+            "text": " You can calculate it"
+        },
+        {
+            "id": 119,
+            "title": "Introduction to Programming & Python",
+            "start": 277.0,
+            "end": 280.0,
+            "text": " But not as fast as a computer can do"
+        },
+        {
+            "id": 120,
+            "title": "Introduction to Programming & Python",
+            "start": 280.0,
+            "end": 281.0,
+            "text": " So in this way"
+        },
+        {
+            "id": 121,
+            "title": "Introduction to Programming & Python",
+            "start": 281.0,
+            "end": 283.0,
+            "text": " A correct communication with a computer"
+        },
+        {
+            "id": 122,
+            "title": "Introduction to Programming & Python",
+            "start": 283.0,
+            "end": 285.0,
+            "text": " It becomes very important"
+        },
+        {
+            "id": 123,
+            "title": "Introduction to Programming & Python",
+            "start": 285.0,
+            "end": 287.0,
+            "text": " And for this we use programming"
+        },
+        {
+            "id": 124,
+            "title": "Introduction to Programming & Python",
+            "start": 287.0,
+            "end": 289.0,
+            "text": " The way I and you are talking in Hindi"
+        },
+        {
+            "id": 125,
+            "title": "Introduction to Programming & Python",
+            "start": 289.0,
+            "end": 291.0,
+            "text": " You must be talking to your friends in English"
+        },
+        {
+            "id": 126,
+            "title": "Introduction to Programming & Python",
+            "start": 291.0,
+            "end": 293.0,
+            "text": " You must be talking in Spanish"
+        },
+        {
+            "id": 127,
+            "title": "Introduction to Programming & Python",
+            "start": 293.0,
+            "end": 295.0,
+            "text": " Or you must be talking in any other language"
+        },
+        {
+            "id": 128,
+            "title": "Introduction to Programming & Python",
+            "start": 295.0,
+            "end": 298.0,
+            "text": " We use programming languages to talk to computers"
+        },
+        {
+            "id": 129,
+            "title": "Introduction to Programming & Python",
+            "start": 298.0,
+            "end": 302.0,
+            "text": " Like Python C C++ Java"
+        },
+        {
+            "id": 130,
+            "title": "Introduction to Programming & Python",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " And many other programming languages in the market"
+        },
+        {
+            "id": 131,
+            "title": "Introduction to Programming & Python",
+            "start": 304.0,
+            "end": 307.0,
+            "text": " But this course is dedicated to Python"
+        },
+        {
+            "id": 132,
+            "title": "Introduction to Programming & Python",
+            "start": 307.0,
+            "end": 310.0,
+            "text": " And it is because Python is very easy"
+        },
+        {
+            "id": 133,
+            "title": "Introduction to Programming & Python",
+            "start": 310.0,
+            "end": 313.0,
+            "text": " Python is the easiest to learn programming language"
+        },
+        {
+            "id": 134,
+            "title": "Introduction to Programming & Python",
+            "start": 313.0,
+            "end": 315.0,
+            "text": " Because when you learn Python"
+        },
+        {
+            "id": 135,
+            "title": "Introduction to Programming & Python",
+            "start": 315.0,
+            "end": 317.0,
+            "text": " And then you start doing things"
+        },
+        {
+            "id": 136,
+            "title": "Introduction to Programming & Python",
+            "start": 317.0,
+            "end": 319.0,
+            "text": " Then it is fun at a different level"
+        },
+        {
+            "id": 137,
+            "title": "Introduction to Programming & Python",
+            "start": 319.0,
+            "end": 321.0,
+            "text": " Python is dynamically typed"
+        },
+        {
+            "id": 138,
+            "title": "Introduction to Programming & Python",
+            "start": 321.0,
+            "end": 323.0,
+            "text": " It is a general purpose programming language"
+        },
+        {
+            "id": 139,
+            "title": "Introduction to Programming & Python",
+            "start": 323.0,
+            "end": 325.0,
+            "text": " It supports object-oriented paradigm"
+        },
+        {
+            "id": 140,
+            "title": "Introduction to Programming & Python",
+            "start": 325.0,
+            "end": 327.0,
+            "text": " And also supports functional approach"
+        },
+        {
+            "id": 141,
+            "title": "Introduction to Programming & Python",
+            "start": 327.0,
+            "end": 329.0,
+            "text": " If you don't know what these two are"
+        },
+        {
+            "id": 142,
+            "title": "Introduction to Programming & Python",
+            "start": 329.0,
+            "end": 331.0,
+            "text": " Then we are going to learn in this course"
+        },
+        {
+            "id": 143,
+            "title": "Introduction to Programming & Python",
+            "start": 331.0,
+            "end": 333.0,
+            "text": " Now it is interpreted"
+        },
+        {
+            "id": 144,
+            "title": "Introduction to Programming & Python",
+            "start": 333.0,
+            "end": 335.0,
+            "text": " It is a high-level programming language"
+        },
+        {
+            "id": 145,
+            "title": "Introduction to Programming & Python",
+            "start": 335.0,
+            "end": 338.0,
+            "text": " And Guido van Rossum started working on it in 1989"
+        },
+        {
+            "id": 146,
+            "title": "Introduction to Programming & Python",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " Many people ask"
+        },
+        {
+            "id": 147,
+            "title": "Introduction to Programming & Python",
+            "start": 340.0,
+            "end": 343.0,
+            "text": " When was Python developed"
+        },
+        {
+            "id": 148,
+            "title": "Introduction to Programming & Python",
+            "start": 343.0,
+            "end": 345.0,
+            "text": " So it was not a day or a year"
+        },
+        {
+            "id": 149,
+            "title": "Introduction to Programming & Python",
+            "start": 345.0,
+            "end": 347.0,
+            "text": " From 1989 to over the period of years"
+        },
+        {
+            "id": 150,
+            "title": "Introduction to Programming & Python",
+            "start": 347.0,
+            "end": 349.0,
+            "text": " Guido van Rossum created it"
+        },
+        {
+            "id": 151,
+            "title": "Introduction to Programming & Python",
+            "start": 349.0,
+            "end": 351.0,
+            "text": " So you will see it in some places in 1991"
+        },
+        {
+            "id": 152,
+            "title": "Introduction to Programming & Python",
+            "start": 351.0,
+            "end": 352.0,
+            "text": " You will also see it in some places in 1992"
+        },
+        {
+            "id": 153,
+            "title": "Introduction to Programming & Python",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " You will also see it in 1989"
+        },
+        {
+            "id": 154,
+            "title": "Introduction to Programming & Python",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " But the truth is"
+        },
+        {
+            "id": 155,
+            "title": "Introduction to Programming & Python",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " It was made over the period of years"
+        },
+        {
+            "id": 156,
+            "title": "Introduction to Programming & Python",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " What are the features of Python"
+        },
+        {
+            "id": 157,
+            "title": "Introduction to Programming & Python",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " The first thing I will tell you"
+        },
+        {
+            "id": 158,
+            "title": "Introduction to Programming & Python",
+            "start": 362.0,
+            "end": 363.0,
+            "text": " It is simple"
+        },
+        {
+            "id": 159,
+            "title": "Introduction to Programming & Python",
+            "start": 363.0,
+            "end": 365.0,
+            "text": " It is the simplest programming language"
+        },
+        {
+            "id": 160,
+            "title": "Introduction to Programming & Python",
+            "start": 365.0,
+            "end": 368.0,
+            "text": " I think this is the best feature of Python"
+        },
+        {
+            "id": 161,
+            "title": "Introduction to Programming & Python",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " And after that you can do anything with it"
+        },
+        {
+            "id": 162,
+            "title": "Introduction to Programming & Python",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " Platform is independent"
+        },
+        {
+            "id": 163,
+            "title": "Introduction to Programming & Python",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " Platform is independent"
+        },
+        {
+            "id": 164,
+            "title": "Introduction to Programming & Python",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " And it means"
+        },
+        {
+            "id": 165,
+            "title": "Introduction to Programming & Python",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " If you write code in Windows"
+        },
+        {
+            "id": 166,
+            "title": "Introduction to Programming & Python",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " Then you can run it on Linux"
+        },
+        {
+            "id": 167,
+            "title": "Introduction to Programming & Python",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " And if you write code in Mac"
+        },
+        {
+            "id": 168,
+            "title": "Introduction to Programming & Python",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " Then you can run it on Windows"
+        },
+        {
+            "id": 169,
+            "title": "Introduction to Programming & Python",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " You can run it on any platform"
+        },
+        {
+            "id": 170,
+            "title": "Introduction to Programming & Python",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " I am writing code in my browser"
+        },
+        {
+            "id": 171,
+            "title": "Introduction to Programming & Python",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " There is no meaning of Mac"
+        },
+        {
+            "id": 172,
+            "title": "Introduction to Programming & Python",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " Because I am using the applet platform"
+        },
+        {
+            "id": 173,
+            "title": "Introduction to Programming & Python",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " But if I write code in my Mac"
+        },
+        {
+            "id": 174,
+            "title": "Introduction to Programming & Python",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " Then you can run it anywhere"
+        },
+        {
+            "id": 175,
+            "title": "Introduction to Programming & Python",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " It is very easy for you"
+        },
+        {
+            "id": 176,
+            "title": "Introduction to Programming & Python",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " It is an open source programming language"
+        },
+        {
+            "id": 177,
+            "title": "Introduction to Programming & Python",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " The biggest thing is"
+        },
+        {
+            "id": 178,
+            "title": "Introduction to Programming & Python",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " You don't have to pay for using Python"
+        },
+        {
+            "id": 179,
+            "title": "Introduction to Programming & Python",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " Which is amazing"
+        },
+        {
+            "id": 180,
+            "title": "Introduction to Programming & Python",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " And Python provides very big library support"
+        },
+        {
+            "id": 181,
+            "title": "Introduction to Programming & Python",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " So many people use this easy language"
+        },
+        {
+            "id": 182,
+            "title": "Introduction to Programming & Python",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " Because of which"
+        },
+        {
+            "id": 183,
+            "title": "Introduction to Programming & Python",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " All the people"
+        },
+        {
+            "id": 184,
+            "title": "Introduction to Programming & Python",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " Are working on some project"
+        },
+        {
+            "id": 185,
+            "title": "Introduction to Programming & Python",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " And all the people's project"
+        },
+        {
+            "id": 186,
+            "title": "Introduction to Programming & Python",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " The code written by them"
+        },
+        {
+            "id": 187,
+            "title": "Introduction to Programming & Python",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " The hard work written by them"
+        },
+        {
+            "id": 188,
+            "title": "Introduction to Programming & Python",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " Maybe someone made something in one year"
+        },
+        {
+            "id": 189,
+            "title": "Introduction to Programming & Python",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " And you can use it in a minute"
+        },
+        {
+            "id": 190,
+            "title": "Introduction to Programming & Python",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " It is very good"
+        },
+        {
+            "id": 191,
+            "title": "Introduction to Programming & Python",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " If I talk from the learning point of view"
+        },
+        {
+            "id": 192,
+            "title": "Introduction to Programming & Python",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " If I talk from the error point of view"
+        },
+        {
+            "id": 193,
+            "title": "Introduction to Programming & Python",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " Then I will say that the error you are getting today"
+        },
+        {
+            "id": 194,
+            "title": "Introduction to Programming & Python",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " Maybe someone came 10 years ago"
+        },
+        {
+            "id": 195,
+            "title": "Introduction to Programming & Python",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " And he broke it"
+        },
+        {
+            "id": 196,
+            "title": "Introduction to Programming & Python",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " And put it on a website like Stack Overflow"
+        },
+        {
+            "id": 197,
+            "title": "Introduction to Programming & Python",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " Then it will be very easy for you"
+        },
+        {
+            "id": 198,
+            "title": "Introduction to Programming & Python",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " It will be very easy for you"
+        },
+        {
+            "id": 199,
+            "title": "Introduction to Programming & Python",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " To find the solution to that problem"
+        },
+        {
+            "id": 200,
+            "title": "Introduction to Programming & Python",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " Python provides a very big library support"
+        },
+        {
+            "id": 201,
+            "title": "Introduction to Programming & Python",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " Then it is very easy to integrate it"
+        },
+        {
+            "id": 202,
+            "title": "Introduction to Programming & Python",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " With other programming languages"
+        },
+        {
+            "id": 203,
+            "title": "Introduction to Programming & Python",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " Like C language"
+        },
+        {
+            "id": 204,
+            "title": "Introduction to Programming & Python",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " It can be linked very well"
+        },
+        {
+            "id": 205,
+            "title": "Introduction to Programming & Python",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " Then there are some applications"
+        },
+        {
+            "id": 206,
+            "title": "Introduction to Programming & Python",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " Which I have written here"
+        },
+        {
+            "id": 207,
+            "title": "Introduction to Programming & Python",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " You can work on database"
+        },
+        {
+            "id": 208,
+            "title": "Introduction to Programming & Python",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " You can work on data science"
+        },
+        {
+            "id": 209,
+            "title": "Introduction to Programming & Python",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " You can work on machine learning"
+        },
+        {
+            "id": 210,
+            "title": "Introduction to Programming & Python",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " You can make web applications"
+        },
+        {
+            "id": 211,
+            "title": "Introduction to Programming & Python",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " With database"
+        },
+        {
+            "id": 212,
+            "title": "Introduction to Programming & Python",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " You can make complex applications"
+        },
+        {
+            "id": 213,
+            "title": "Introduction to Programming & Python",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " And to make your business"
+        },
+        {
+            "id": 214,
+            "title": "Introduction to Programming & Python",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " To move forward"
+        },
+        {
+            "id": 215,
+            "title": "Introduction to Programming & Python",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " You can do complex mathematical operations"
+        },
+        {
+            "id": 216,
+            "title": "Introduction to Programming & Python",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " With the help of python"
+        },
+        {
+            "id": 217,
+            "title": "Introduction to Programming & Python",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " I am using rapplet here"
+        },
+        {
+            "id": 218,
+            "title": "Introduction to Programming & Python",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " Because it is very easy to share code"
+        },
+        {
+            "id": 219,
+            "title": "Introduction to Programming & Python",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " It is very easy to install python locally"
+        },
+        {
+            "id": 220,
+            "title": "Introduction to Programming & Python",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " Simply"
+        },
+        {
+            "id": 221,
+            "title": "Introduction to Programming & Python",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " On any platform"
+        },
+        {
+            "id": 222,
+            "title": "Introduction to Programming & Python",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " You can simply install it"
+        },
+        {
+            "id": 223,
+            "title": "Introduction to Programming & Python",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " Just like any game"
+        },
+        {
+            "id": 224,
+            "title": "Introduction to Programming & Python",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " And"
+        },
+        {
+            "id": 225,
+            "title": "Introduction to Programming & Python",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " If you are in mac"
+        },
+        {
+            "id": 226,
+            "title": "Introduction to Programming & Python",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " Then the installation is as simple as you see in your computer screen"
+        },
+        {
+            "id": 227,
+            "title": "Introduction to Programming & Python",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " So you can install python"
+        },
+        {
+            "id": 228,
+            "title": "Introduction to Programming & Python",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " And one thing you must keep in mind"
+        },
+        {
+            "id": 229,
+            "title": "Introduction to Programming & Python",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " If you are installing python in your computer"
+        },
+        {
+            "id": 230,
+            "title": "Introduction to Programming & Python",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " That you must"
+        },
+        {
+            "id": 231,
+            "title": "Introduction to Programming & Python",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " Check the path variable"
+        },
+        {
+            "id": 232,
+            "title": "Introduction to Programming & Python",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " At python 3."
+        },
+        {
+            "id": 233,
+            "title": "Introduction to Programming & Python",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " Which is a path"
+        },
+        {
+            "id": 234,
+            "title": "Introduction to Programming & Python",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " Because if you don't check it"
+        },
+        {
+            "id": 235,
+            "title": "Introduction to Programming & Python",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " Then you may not be able to use python"
+        },
+        {
+            "id": 236,
+            "title": "Introduction to Programming & Python",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " From the terminal"
+        },
+        {
+            "id": 237,
+            "title": "Introduction to Programming & Python",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " So if I open my terminal"
+        },
+        {
+            "id": 238,
+            "title": "Introduction to Programming & Python",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " Whether you are in windows"
+        },
+        {
+            "id": 239,
+            "title": "Introduction to Programming & Python",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " Or anywhere else"
+        },
+        {
+            "id": 240,
+            "title": "Introduction to Programming & Python",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " I will write python"
+        },
+        {
+            "id": 241,
+            "title": "Introduction to Programming & Python",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " So we have to solve this problem"
+        },
+        {
+            "id": 242,
+            "title": "Introduction to Programming & Python",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " If you are in linux"
+        },
+        {
+            "id": 243,
+            "title": "Introduction to Programming & Python",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " Or in mac"
+        },
+        {
+            "id": 244,
+            "title": "Introduction to Programming & Python",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " Then if you write python"
+        },
+        {
+            "id": 245,
+            "title": "Introduction to Programming & Python",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " Then you will get this error"
+        },
+        {
+            "id": 246,
+            "title": "Introduction to Programming & Python",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " So if you write python 3"
+        },
+        {
+            "id": 247,
+            "title": "Introduction to Programming & Python",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " Then you will get python's rappel"
+        },
+        {
+            "id": 248,
+            "title": "Introduction to Programming & Python",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " Rappel is full form of"
+        },
+        {
+            "id": 249,
+            "title": "Introduction to Programming & Python",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " Read evaluate print loop"
+        },
+        {
+            "id": 250,
+            "title": "Introduction to Programming & Python",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " And here you can use python as a calculator"
+        },
+        {
+            "id": 251,
+            "title": "Introduction to Programming & Python",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " You can use"
+        },
+        {
+            "id": 252,
+            "title": "Introduction to Programming & Python",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " These kind of commands"
+        },
+        {
+            "id": 253,
+            "title": "Introduction to Programming & Python",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " If you don't know"
+        },
+        {
+            "id": 254,
+            "title": "Introduction to Programming & Python",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " What is print statement"
+        },
+        {
+            "id": 255,
+            "title": "Introduction to Programming & Python",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " So we are going to read"
+        },
+        {
+            "id": 256,
+            "title": "Introduction to Programming & Python",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " Python's rappel"
+        },
+        {
+            "id": 257,
+            "title": "Introduction to Programming & Python",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " But I want to digest things"
+        },
+        {
+            "id": 258,
+            "title": "Introduction to Programming & Python",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " Day by day"
+        },
+        {
+            "id": 259,
+            "title": "Introduction to Programming & Python",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " So if you want to come out of rappel"
+        },
+        {
+            "id": 260,
+            "title": "Introduction to Programming & Python",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " That is if you want to come out of"
+        },
+        {
+            "id": 261,
+            "title": "Introduction to Programming & Python",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " Read evaluate print loop"
+        },
+        {
+            "id": 262,
+            "title": "Introduction to Programming & Python",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " Then exit and you will come out"
+        },
+        {
+            "id": 263,
+            "title": "Introduction to Programming & Python",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " But you know what I am going to do"
+        },
+        {
+            "id": 264,
+            "title": "Introduction to Programming & Python",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " I am going to use rapplet"
+        },
+        {
+            "id": 265,
+            "title": "Introduction to Programming & Python",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " And in rapplet"
+        },
+        {
+            "id": 266,
+            "title": "Introduction to Programming & Python",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " Whatever we make"
+        },
+        {
+            "id": 267,
+            "title": "Introduction to Programming & Python",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " Files and projects"
+        },
+        {
+            "id": 268,
+            "title": "Introduction to Programming & Python",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " That is called rappel"
+        },
+        {
+            "id": 269,
+            "title": "Introduction to Programming & Python",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " And this rappel name came from here"
+        },
+        {
+            "id": 270,
+            "title": "Introduction to Programming & Python",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " Read evaluate print loop"
+        },
+        {
+            "id": 271,
+            "title": "Introduction to Programming & Python",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " And this is derived from"
+        },
+        {
+            "id": 272,
+            "title": "Introduction to Programming & Python",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " Many programming languages"
+        },
+        {
+            "id": 273,
+            "title": "Introduction to Programming & Python",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " So if I write hello world"
+        },
+        {
+            "id": 274,
+            "title": "Introduction to Programming & Python",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " And then click on run"
+        },
+        {
+            "id": 275,
+            "title": "Introduction to Programming & Python",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " So you see it is so easy to run"
+        },
+        {
+            "id": 276,
+            "title": "Introduction to Programming & Python",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " I want to see its output"
+        },
+        {
+            "id": 277,
+            "title": "Introduction to Programming & Python",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " And its output has come"
+        },
+        {
+            "id": 278,
+            "title": "Introduction to Programming & Python",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " Why not"
+        },
+        {
+            "id": 279,
+            "title": "Introduction to Programming & Python",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " Hello world"
+        },
+        {
+            "id": 280,
+            "title": "Introduction to Programming & Python",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " Now if I do print 7"
+        },
+        {
+            "id": 281,
+            "title": "Introduction to Programming & Python",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " Or 5 and run it"
+        },
+        {
+            "id": 282,
+            "title": "Introduction to Programming & Python",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " So here it will run"
+        },
+        {
+            "id": 283,
+            "title": "Introduction to Programming & Python",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " And then I will see 5"
+        },
+        {
+            "id": 284,
+            "title": "Introduction to Programming & Python",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " So basically what is happening here"
+        },
+        {
+            "id": 285,
+            "title": "Introduction to Programming & Python",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " I am running the code"
+        },
+        {
+            "id": 286,
+            "title": "Introduction to Programming & Python",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " On the rapplet servers"
+        },
+        {
+            "id": 287,
+            "title": "Introduction to Programming & Python",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " And I am getting its output here"
+        },
+        {
+            "id": 288,
+            "title": "Introduction to Programming & Python",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " In this way even if my computer is slow"
+        },
+        {
+            "id": 289,
+            "title": "Introduction to Programming & Python",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " I can run python very well"
+        },
+        {
+            "id": 290,
+            "title": "Introduction to Programming & Python",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " And I can make new files here"
+        },
+        {
+            "id": 291,
+            "title": "Introduction to Programming & Python",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " I can make new files"
+        },
+        {
+            "id": 292,
+            "title": "Introduction to Programming & Python",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " I can open new files"
+        },
+        {
+            "id": 293,
+            "title": "Introduction to Programming & Python",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " And here I can read this text"
+        },
+        {
+            "id": 294,
+            "title": "Introduction to Programming & Python",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " I can watch this video"
+        },
+        {
+            "id": 295,
+            "title": "Introduction to Programming & Python",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " I can keep it wherever I want"
+        },
+        {
+            "id": 296,
+            "title": "Introduction to Programming & Python",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " Up, down, front, back"
+        },
+        {
+            "id": 297,
+            "title": "Introduction to Programming & Python",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " Or if I don't want to watch this video"
+        },
+        {
+            "id": 298,
+            "title": "Introduction to Programming & Python",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " I am practicing something"
+        },
+        {
+            "id": 299,
+            "title": "Introduction to Programming & Python",
+            "start": 644.0,
+            "end": 646.0,
+            "text": " So make it small"
+        },
+        {
+            "id": 300,
+            "title": "Introduction to Programming & Python",
+            "start": 646.0,
+            "end": 648.0,
+            "text": " And then park it here"
+        },
+        {
+            "id": 301,
+            "title": "Introduction to Programming & Python",
+            "start": 648.0,
+            "end": 650.0,
+            "text": " And then when you want to watch"
+        },
+        {
+            "id": 302,
+            "title": "Introduction to Programming & Python",
+            "start": 650.0,
+            "end": 652.0,
+            "text": " Make it big like this"
+        },
+        {
+            "id": 303,
+            "title": "Introduction to Programming & Python",
+            "start": 652.0,
+            "end": 654.0,
+            "text": " So it will be a very good learning experience"
+        },
+        {
+            "id": 304,
+            "title": "Introduction to Programming & Python",
+            "start": 654.0,
+            "end": 656.0,
+            "text": " So I will request you all"
+        },
+        {
+            "id": 305,
+            "title": "Introduction to Programming & Python",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " That all of you"
+        },
+        {
+            "id": 306,
+            "title": "Introduction to Programming & Python",
+            "start": 658.0,
+            "end": 660.0,
+            "text": " The playlist of python that I am going to make official"
+        },
+        {
+            "id": 307,
+            "title": "Introduction to Programming & Python",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " 100 days of code playlist"
+        },
+        {
+            "id": 308,
+            "title": "Introduction to Programming & Python",
+            "start": 662.0,
+            "end": 664.0,
+            "text": " Do access it"
+        },
+        {
+            "id": 309,
+            "title": "Introduction to Programming & Python",
+            "start": 664.0,
+            "end": 666.0,
+            "text": " Like the video"
+        },
+        {
+            "id": 310,
+            "title": "Introduction to Programming & Python",
+            "start": 666.0,
+            "end": 668.0,
+            "text": " Subscribe the channel"
+        },
+        {
+            "id": 311,
+            "title": "Introduction to Programming & Python",
+            "start": 668.0,
+            "end": 670.0,
+            "text": " So that you don't miss any day"
+        },
+        {
+            "id": 312,
+            "title": "Introduction to Programming & Python",
+            "start": 670.0,
+            "end": 672.0,
+            "text": " This is the journey of 100 days of code"
+        },
+        {
+            "id": 313,
+            "title": "Introduction to Programming & Python",
+            "start": 672.0,
+            "end": 674.0,
+            "text": " I don't want you to miss any day"
+        },
+        {
+            "id": 314,
+            "title": "Introduction to Programming & Python",
+            "start": 674.0,
+            "end": 676.0,
+            "text": " Access python playlist"
+        },
+        {
+            "id": 315,
+            "title": "Introduction to Programming & Python",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " I will talk about many good things"
+        },
+        {
+            "id": 316,
+            "title": "Introduction to Programming & Python",
+            "start": 678.0,
+            "end": 680.0,
+            "text": " And day 2 is going to be dedicated"
+        },
+        {
+            "id": 317,
+            "title": "Introduction to Programming & Python",
+            "start": 680.0,
+            "end": 682.0,
+            "text": " On some very interesting thing"
+        },
+        {
+            "id": 318,
+            "title": "Introduction to Programming & Python",
+            "start": 682.0,
+            "end": 684.0,
+            "text": " So you guys wait for day 2"
+        },
+        {
+            "id": 319,
+            "title": "Introduction to Programming & Python",
+            "start": 684.0,
+            "end": 686.0,
+            "text": " And we will meet after that"
+        },
+        {
+            "id": 320,
+            "title": "Introduction to Programming & Python",
+            "start": 686.0,
+            "end": 688.0,
+            "text": " ' all for now in this video"
+        },
+        {
+            "id": 321,
+            "title": "Introduction to Programming & Python",
+            "start": 688.0,
+            "end": 690.0,
+            "text": " Thank you so much guys for watching this video"
+        },
+        {
+            "id": 322,
+            "title": "Introduction to Programming & Python",
+            "start": 690.0,
+            "end": 692.0,
+            "text": " And I will see you next time"
+        },
+        {
+            "id": 323,
+            "title": "Introduction to Programming & Python",
+            "start": 706.0,
+            "end": 708.0,
+            "text": " Bye Bye"
+        }
+    ],
+    "text": " Welcome to 100 days of code guys In 100 days of code we are going to learn python programming from zero to job ready If you have given 100 days here Dedicated 100 days So I will tell you in a bite size lesson Python programming we will take it to the advanced of zero In the beginning you will think that how easy it is It is a play of children And after that such videos will go ahead And we will go to day 100 We will raise the bar like anything We will work on complex projects We will work on things that are used in the industry So it will be a lot of excitement and fun Python is a dynamically typed object oriented programming language Which was made by Guido Van Rossum in 1991 Guido Van Rossum was watching a show called Monty Python Circus on TV When he was working on this language And he thought why not I give it a name Python And since then his name is Python In this course we will do a lot of practice along with theory A lot of exercises and quizzes are going to come in it And we are waiting for a lot of challenges for you So that's why I am telling you I will enter my computer button And immediately introduce you to the strange and random nature of Python So right now you like this video And subscribe and turn on the notifications So that you don't miss any day And keep getting notifications every day Because it is very easy to get lost in the sea of YouTube So you all have accepted the 100 days of code challenge right now Write in the comment section below I accept the 100 days of code challenge Let's get started So I have come here in Google Chrome browser And I will tell you how to download and install Python So as soon as you write Python So you will come to python.org And here according to your platform Sir, the latest download of Python will be available As you can see I am in Mac OS So for Mac OS Python 3.11 is giving So I will download it And as soon as it will be downloaded You can download your favorite IDE, VS code Or you can download anything Python to use in your computer But I will use the applet here And you can use the applet This is a collaborative browser-based IDE I am using it because Because it seems very easy to use And along with that It is going to be very easy for you to give code for me So here I will sign in with my Google account And after that I will be redirected to this screen So as you can see My account is being downloaded All my rappels are here Rapplet basically gives you an online way to write code If your computer is not fast Or you have a problem Compute wise That is, your computer lacks a lot So you just need a browser tab And you can follow me And because I will use the applet It will be easy for you to follow me So here I will go to my rappels quickly I have already made some rappels And I scroll down And I will go to the folder And this is our day 1 rappel So here you can see That my video will be seen in the floating pane And here will be our content And here we will write the code So I will keep the console here And along with that The code I will show you I will close it here I will write the code here And here the output of that code will be there So I will quickly make a new file So I will click here And open main.py And I want to open main.py here So you see how easy it is to use it Here will be the tutorial Here we will write the code Here will be the output And here will be our video Which you can watch Now here I have put a demo video You will get to see our day video here If you are thinking that How I did this Then I will give you a link in the description You will get to know how to do this In case any teacher is watching this So now let's talk about python quickly But before that I want to talk about what is programming So as you can see Programming is a way for us to tell computers what to do We want to tell computers what to do And we do that with the help of programming If you have a calculator at home So the calculator is programmed In such a way that we can tell it How much is 5 plus 9 Now 5 plus 9 you will say It is 14 I know this So why should I use a calculator But how about 2 3 4 5 3 4 5 3 Multiplied by 5 6 4 5 6 You can calculate it But not as fast as a computer can do So in this way A correct communication with a computer It becomes very important And for this we use programming The way I and you are talking in Hindi You must be talking to your friends in English You must be talking in Spanish Or you must be talking in any other language We use programming languages to talk to computers Like Python C C++ Java And many other programming languages in the market But this course is dedicated to Python And it is because Python is very easy Python is the easiest to learn programming language Because when you learn Python And then you start doing things Then it is fun at a different level Python is dynamically typed It is a general purpose programming language It supports object-oriented paradigm And also supports functional approach If you don't know what these two are Then we are going to learn in this course Now it is interpreted It is a high-level programming language And Guido van Rossum started working on it in 1989 Many people ask When was Python developed So it was not a day or a year From 1989 to over the period of years Guido van Rossum created it So you will see it in some places in 1991 You will also see it in some places in 1992 You will also see it in 1989 But the truth is It was made over the period of years What are the features of Python The first thing I will tell you It is simple It is the simplest programming language I think this is the best feature of Python And after that you can do anything with it Platform is independent Platform is independent And it means If you write code in Windows Then you can run it on Linux And if you write code in Mac Then you can run it on Windows You can run it on any platform I am writing code in my browser There is no meaning of Mac Because I am using the applet platform But if I write code in my Mac Then you can run it anywhere It is very easy for you It is an open source programming language The biggest thing is You don't have to pay for using Python Which is amazing And Python provides very big library support So many people use this easy language Because of which All the people Are working on some project And all the people's project The code written by them The hard work written by them Maybe someone made something in one year And you can use it in a minute It is very good If I talk from the learning point of view If I talk from the error point of view Then I will say that the error you are getting today Maybe someone came 10 years ago And he broke it And put it on a website like Stack Overflow Then it will be very easy for you It will be very easy for you To find the solution to that problem Python provides a very big library support Then it is very easy to integrate it With other programming languages Like C language It can be linked very well Then there are some applications Which I have written here You can work on database You can work on data science You can work on machine learning You can make web applications With database You can make complex applications And to make your business To move forward You can do complex mathematical operations With the help of python I am using rapplet here Because it is very easy to share code It is very easy to install python locally Simply On any platform You can simply install it Just like any game And If you are in mac Then the installation is as simple as you see in your computer screen So you can install python And one thing you must keep in mind If you are installing python in your computer That you must Check the path variable At python 3. Which is a path Because if you don't check it Then you may not be able to use python From the terminal So if I open my terminal Whether you are in windows Or anywhere else I will write python So we have to solve this problem If you are in linux Or in mac Then if you write python Then you will get this error So if you write python 3 Then you will get python's rappel Rappel is full form of Read evaluate print loop And here you can use python as a calculator You can use These kind of commands If you don't know What is print statement So we are going to read Python's rappel But I want to digest things Day by day So if you want to come out of rappel That is if you want to come out of Read evaluate print loop Then exit and you will come out But you know what I am going to do I am going to use rapplet And in rapplet Whatever we make Files and projects That is called rappel And this rappel name came from here Read evaluate print loop And this is derived from Many programming languages So if I write hello world And then click on run So you see it is so easy to run I want to see its output And its output has come Why not Hello world Now if I do print 7 Or 5 and run it So here it will run And then I will see 5 So basically what is happening here I am running the code On the rapplet servers And I am getting its output here In this way even if my computer is slow I can run python very well And I can make new files here I can make new files I can open new files And here I can read this text I can watch this video I can keep it wherever I want Up, down, front, back Or if I don't want to watch this video I am practicing something So make it small And then park it here And then when you want to watch Make it big like this So it will be a very good learning experience So I will request you all That all of you The playlist of python that I am going to make official 100 days of code playlist Do access it Like the video Subscribe the channel So that you don't miss any day This is the journey of 100 days of code I don't want you to miss any day Access python playlist I will talk about many good things And day 2 is going to be dedicated On some very interesting thing So you guys wait for day 2 And we will meet after that that's all for now in this video Thank you so much guys for watching this video And I will see you next time Bye Bye"
+}
