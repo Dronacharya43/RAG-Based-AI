@@ -2,8 +2,7 @@ import requests
 import os
 import json
 import pandas as pd
-import numpy as np
-from sklearn.metrics.pairwise import cosine_similarity  
+import joblib
 
 def create_embedding(text_list):
     if not text_list:
@@ -56,4 +55,4 @@ print(f"Successfully processed {len(my_dicts)} total chunks.")
 # print(my_dict)
 
 df = pd.DataFrame.from_records(my_dicts)
-print(my_dicts)
+joblib.dump(df, 'embedding.joblib')
