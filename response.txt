@@ -1,0 +1,9 @@
+Answer:
+Python is defined in the course as a dynamically typed object-oriented programming language and is also described as being one of the easiest languages to learn.
+
+📺 Learn it here:
+• Video 1 — Introduction to Programming & Python
+  Timestamp: 00:34 - 00:37
+  Covers: Python's definition as a dynamically typed object-oriented programming language
+  Timestamp: 05:10 - 05:13
+  Covers: Python being noted as the easiest programming language to learn
