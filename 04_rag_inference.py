@@ -96,3 +96,14 @@ response = inference(prompt)["response"]
 
 with open("response.txt", "w", encoding="utf-8") as f:
     f.write(response)
+
+
+"""
+This script executes the final Retrieval-Augmented Generation (RAG) pipeline. 
+It loads the previously saved embeddings database and captures a user's question. 
+The question is embedded using the Ollama bge-m3 model, and cosine similarity 
+is applied to retrieve the top 5 most relevant transcript chunks. These chunks 
+are injected into a structured prompt, which is then sent to a local Qwen model 
+via Ollama to generate a context-aware answer. Both the constructed prompt and 
+the final generated response are saved locally for review.
+"""

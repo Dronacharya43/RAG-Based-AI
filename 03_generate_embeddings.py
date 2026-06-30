@@ -56,3 +56,12 @@ print(f"Successfully processed {len(my_dicts)} total chunks.")
 
 df = pd.DataFrame.from_records(my_dicts)
 joblib.dump(df, 'embedding.joblib')
+
+
+"""
+This script generates text embeddings for the transcribed JSON data using the 
+Ollama bge-m3 model. To prevent system crashes from high memory load, the text 
+is processed in smaller batches (100 chunks at a time) rather than all at once. 
+The generated embeddings are then combined with their respective metadata, converted 
+into a Pandas DataFrame to act as a database, and saved locally as 'embedding.joblib'.
+"""
